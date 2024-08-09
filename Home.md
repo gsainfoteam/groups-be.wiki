@@ -1,1 +1,1 @@
-# Welcome to the vapor-auth-be wiki!
+# Groups
