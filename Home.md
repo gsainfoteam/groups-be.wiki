@@ -5,3 +5,9 @@ Infoteam 뿐만이 아니라 Infoteam이 인증한 다양한 서버가 그룹에
 
 ## Caution
 해당 프로젝트를 이해하기 위해서는 Infoteam-IdP에 대한 이해가 선행되어야 한다.
+
+## People
+본 프로젝트를 진행한 인원이다.  
+[Shiwon Park](https://github.com/siwonpada) (2023 winter ~)  
+[GanghyeonSeo](https://github.com/GanghyeonSeo) (2023 winter ~)  
+[rabo8497](https://github.com/rabo8497) (2023 winter ~ 2023 spring)
