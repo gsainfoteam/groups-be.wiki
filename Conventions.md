@@ -8,4 +8,4 @@
 두번째는 딱히 그런것은 없음. 
 
 # Pull Request
-PR을 열때, 우리는 reviewer를 할당하게 됩니다. 이때, 개인을 부르지 말고, github의 그룹기능을 활용하여 @group-be를 reviewer로 할당하여 더 유연한 관리를 추구합시다.
+PR을 열때, 우리는 reviewer를 할당하게 됩니다. 이때, 개인을 부르지 말고, github의 Teams기능을 활용하여 @group-be를 reviewer로 할당하여 더 유연한 관리를 추구합시다.
